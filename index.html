@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rithan and Friends – Local shopping, delivery and more</title>
+<meta name="description" content="Rithan and Friends is an Android app for shopping from our RK Store and local shops, quick delivery, local listings and rewards.">
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --card: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --brand: #0284c7;
+    --brand-dark: #075985;
+    --line: #e2e8f0;
+    --soft: #e0f2fe;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    font-size: 16px;
+  }
+  header {
+    background: linear-gradient(135deg, var(--brand-dark), var(--brand));
+    color: #fff;
+    padding: 72px 20px 80px;
+    text-align: center;
+  }
+  header .badge {
+    display: inline-block;
+    background: rgba(255,255,255,.16);
+    border-radius: 999px;
+    padding: 4px 14px;
+    font-size: 13px;
+    letter-spacing: .04em;
+    margin-bottom: 14px;
+  }
+  header h1 { margin: 0 0 10px; font-size: clamp(30px, 6vw, 46px); }
+  header p { margin: 0 auto; max-width: 600px; opacity: .92; font-size: 17px; }
+  .soon {
+    display: inline-block;
+    margin-top: 22px;
+    background: #fff;
+    color: var(--brand-dark);
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-weight: 600;
+    font-size: 15px;
+  }
+  main { max-width: 900px; margin: -36px auto 48px; padding: 0 16px; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 28px clamp(20px, 4vw, 40px);
+    margin-bottom: 18px;
+    box-shadow: 0 1px 3px rgba(15,23,42,.05);
+  }
+  h2 { font-size: 22px; margin: 0 0 12px; color: var(--brand-dark); }
+  h3 { font-size: 17px; margin: 0 0 6px; }
+  p { margin: 0 0 12px; }
+  a { color: var(--brand); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-top: 8px; }
+  .item { background: #f8fafc; border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+  .item p { margin: 0; font-size: 15px; color: var(--muted); }
+  nav.links { text-align: center; padding: 0 16px 12px; font-size: 14px; }
+  nav.links a { margin: 0 8px; }
+  footer { text-align: center; color: var(--muted); font-size: 14px; padding: 0 16px 40px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="badge">ANDROID APP</div>
+  <h1>Rithan and Friends</h1>
+  <p>Shop from RK Store and local shops, get quick delivery, browse local listings and earn rewards &mdash; all in one app from Mudukulathur, Tamil Nadu.</p>
+  <div class="soon">Coming soon on Google Play</div>
+</header>
+
+<main>
+
+  <section class="card">
+    <h2>About us</h2>
+    <p><strong>Rithan and Friends</strong> is a local marketplace app run by Rithan Kumaran. Customers can order products from our own <strong>RK Store</strong> as well as from local shops and businesses registered on the app, and get them delivered by delivery partners.</p>
+    <p>Orders and payments are for products and delivery only. Prices, availability and delivery details are shown in the app before you pay.</p>
+  </section>
+
+  <section class="card">
+    <h2>What you can do in the app</h2>
+    <div class="grid">
+      <div class="item"><h3>RK Store</h3><p>Order daily-use products with Regular or Express delivery.</p></div>
+      <div class="item"><h3>Local shops</h3><p>Businesses list their products and receive orders through the app.</p></div>
+      <div class="item"><h3>Delivery</h3><p>Delivery partners pick up and deliver orders, with live tracking while a delivery is active.</p></div>
+      <div class="item"><h3>Local listings</h3><p>Browse land and second-hand listings and contact the person who posted them.</p></div>
+      <div class="item"><h3>Offers &amp; rewards</h3><p>Use offer cards and referral rewards on your orders. Rewards have no cash value.</p></div>
+      <div class="item"><h3>Games</h3><p>Free casual games inside the app for fun. No betting or real-money gaming.</p></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Policies &amp; support</h2>
+    <p>Please read our policies before using the app:</p>
+    <p>
+      <a href="terms.html">Terms of Service</a> &middot;
+      <a href="privacy-policy.html">Privacy Policy</a> &middot;
+      <a href="refund-policy.html">Cancellation &amp; Refund Policy</a> &middot;
+      <a href="delete-account.html">Delete Account</a> &middot;
+      <a href="contact.html">Contact Us</a>
+    </p>
+    <p>Questions? Email <a href="mailto:rithankumaran320@gmail.com">rithankumaran320@gmail.com</a>.</p>
+  </section>
+
+</main>
+
+<nav class="links">
+  <a href="terms.html">Terms</a> &middot;
+  <a href="privacy-policy.html">Privacy Policy</a> &middot;
+  <a href="refund-policy.html">Refund Policy</a> &middot;
+  <a href="contact.html">Contact Us</a>
+</nav>
+
+<footer>
+  &copy; 2026 Rithan and Friends &middot; Rithan Kumaran. Mudukulathur, Ramanathapuram, Tamil Nadu, India.
+</footer>
+
+</body>
+</html>
